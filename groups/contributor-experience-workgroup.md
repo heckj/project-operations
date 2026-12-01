@@ -50,6 +50,8 @@ We are grateful for the service of the following emeritus workgroup member:
 
 - Max Desiatov ([@MaxDesiatov](https://github.com/MaxDesiatov))
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Communication
 
 The Contributor Experience Workgroup communicates with the broader Swift community using the Development forum for general discussions and questions about the contributor experience. The workgroup can be reached privately on the Swift Forums by messaging [@contributor-experience-workgroup](https://forums.swift.org/g/contributor-experience-workgroup).

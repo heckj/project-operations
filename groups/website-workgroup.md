@@ -37,6 +37,8 @@ We are grateful for the service of the following emeritus workgroup members:
 - Tim Triemstra, Apple ([@TimTr](https://github.com/TimTr))
 - Tom Doron, Apple ([@tomerd](https://github.com/tomerd))
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Charter
 
 The main goal of the Swift website workgroup is to define a set of processes governing contributions to the Swift.org website and actively guide contributors along the website's goals as the defined above.

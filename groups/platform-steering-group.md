@@ -21,6 +21,7 @@ The current members of the Platform Steering Group are:
 - Kuba Mracek ([@kubamracek](https://github.com/kubamracek))
 - Rokhini Prabhu ([@rokhinip](https://github.com/rokhinip))
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
 
 ## Evolution
 

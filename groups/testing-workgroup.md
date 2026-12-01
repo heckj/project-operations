@@ -82,6 +82,8 @@ Workgroup members will try to make a decision independently by consensus
 whenever possible, and will raise issues to the Core Team when there are
 particular challenges with reaching consensus on significant decisions.
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Meetings
 
 The Testing Workgroup meets biweekly on Monday at 1:05PM PT (USA Pacific).

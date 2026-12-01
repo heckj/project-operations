@@ -41,6 +41,8 @@ The current members of the Language Steering Group are:
 - Becca Royal-Gordon ([@beccadax](https://github.com/beccadax))
 - Xiaodi Wu ([@xwu](https://github.com/xwu))
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Decision making
 
 The Language Steering Group is commissioned by the Swift Core Team to make decisions on its behalf, and it typically works autonomously, with a goal of reaching consensus within the workgroup whenever possible. Final decision-making authority about all language evolution topics rests with the Project Lead.

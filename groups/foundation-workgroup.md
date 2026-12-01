@@ -47,6 +47,8 @@ The Core Team also selects one member of the workgroup as the chair. The chair h
 
 Workgroup members will try to make a decision independently by consensus whenever possible, and will raise issues to the Core Team when there are particular challenges with reaching consensus on significant decisions.
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Communication
 
 The Foundation Workgroup communicates with the broader Swift community using the [forum](https://forums.swift.org/c/related-projects/foundation/99) for general discussions.

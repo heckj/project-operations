@@ -34,6 +34,8 @@ The Platform Steering Group selects one member of the Windows workgroup as the c
 
 Where the workgroup is uncertain of or unable to agree on the way forward, members may raise issues to the relevant Steering Group(s) for consideration. Significant decisions should be made following the usual Swift Evolution process to allow for community participation and Steering Group oversight.
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Meetings
 
 The Windows workgroup meets biweekly on Wednesday at 9am PST (U.S. Pacific Time).

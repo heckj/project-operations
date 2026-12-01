@@ -19,7 +19,8 @@ The Android workgroup will:
 
 ## Communication
 
-The Swift Android workgroup uses the [Swift Android forum](https://forums.swift.org/c/platform/android/115) for general discussions. It can also be contacted privately by messaging [@android-workgroup](https://forums.swift.org/g/android-workgroup) on the Swift Forums.
+The Swift Android workgroup uses the [Swift Android forum](https://forums.swift.org/c/platform/android/115) for general discussions.
+It can also be contacted privately by messaging [@android-workgroup](https://forums.swift.org/g/android-workgroup) on the Swift Forums.
 
 ## Membership
 
@@ -47,6 +48,8 @@ The current members of the Android workgroup are:
 - Marc Prud'hommeaux ([@marcprux](https://forums.swift.org/u/marcprux/summary))
 - Robbert Brandsma ([@obbut](https://forums.swift.org/u/obbut/summary))
 - Saleem Abdulrasool ([@compnerd](https://forums.swift.org/u/compnerd/summary))
+
+The Swift project has a Discord that workgroup members may use for real-time discussion.
 
 ## Meetings
 

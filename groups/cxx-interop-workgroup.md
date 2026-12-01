@@ -24,6 +24,7 @@ Membership in the C++ Interoperability workgroup is open to anyone who wishes to
 
 The C++ Interoperability workgroup adheres to the Swift code of conduct. If community members have any concerns about the adherence of the workgroup or one of its members to the code of conduct, they should contact a member of the Swift Core Team.
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
 
 ## Communication
 

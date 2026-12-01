@@ -77,6 +77,8 @@ Workgroup members will try to make a decision independently by consensus
 whenever possible, and will raise issues to the Core Team when there are particular
 challenges with reaching consensus on significant decisions.
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Communication
 
 The Documentation Tooling Workgroup communicates with the broader Swift community using

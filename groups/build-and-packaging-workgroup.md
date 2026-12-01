@@ -58,6 +58,8 @@ Membership in the Build and Packaging Workgroup is contribution-based and expect
 
 Workgroup members will try to make a decision independently by consensus whenever possible, and will raise issues to the [Ecosystem Steering Group](https://www.swift.org/ecosystem-steering-group) when there are particular challenges with reaching consensus.
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Community Participation
 
 Everyone is invited to help improve Swift's build and packaging experience and participate in the Workgroup's initiatives. Here are some ways to consider participating:

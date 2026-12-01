@@ -41,6 +41,8 @@ We are grateful for the service of the following emeritus workgroup members:
 - Todd Varland, Amazon ([@toddvarland](https://github.com/toddvarland))
 - Tom Doron, Apple, Core team rep ([@tomerd](https://github.com/tomerd))
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
+
 ## Communication
 
 The Swift Server workgroup uses the [Swift Server forum](https://forums.swift.org/c/server) for general discussion.

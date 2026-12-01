@@ -49,6 +49,7 @@ The current members of the Ecosystem Steering Group are:
 - Tim Condon [@0xTim](https://github.com/0xTim)
 - Tina Liu [@itingliu](https://github.com/itingliu)
 
+The Swift project has a Discord that workgroup members may use for real-time discussion.
 
 ## Decision making
 
